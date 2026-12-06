@@ -1,0 +1,3 @@
+# Thinkrium Predictor
+Install in modules/custom/thinkrium_predictor, enable in Extend, grant Run Thinkrium forecasts to trusted roles, and visit /admin/content/thinkrium-predictor. Select a content type, date and numeric field, then forecast. Uses ordinary least squares on daily sums, UTC dates, excludes missing dates, published accessible nodes only, maximum 10,000 records. At least three distinct dates required. Negative estimates are not clamped. SVG chart is standalone; no Charts or external AI API required. No persistent models, cron, or LLM in this initial version. Test on a staging Drupal 11 installation.
+"# TEP_Predictor" 
