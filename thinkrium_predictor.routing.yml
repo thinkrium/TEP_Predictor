@@ -1,0 +1,9 @@
+thinkrium_predictor.forecast:
+  path: '/admin/content/thinkrium-predictor'
+  defaults:
+    _controller: '\Drupal\thinkrium_predictor\Controller\PredictorController::forecast'
+    _title: 'Thinkrium Predictor'
+  requirements:
+    _permission: 'run thinkrium forecasts'
+  options:
+    _admin_route: TRUE

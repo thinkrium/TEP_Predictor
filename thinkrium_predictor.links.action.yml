@@ -1,0 +1,7 @@
+thinkrium_predictor.generate:
+  route_name: thinkrium_predictor.forecast
+  title: 'Generate Forecast'
+  appears_on:
+    - view.content.page_1
+    - system.admin_content
+  weight: 10

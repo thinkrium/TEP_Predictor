@@ -1,0 +1,4 @@
+thinkrium_predictor.forecast:
+  title: 'Thinkrium Predictor'
+  route_name: thinkrium_predictor.forecast
+  parent: system.admin_content

@@ -1,0 +1,3 @@
+run thinkrium forecasts:
+  title: 'Run Thinkrium forecasts'
+  description: 'Generate predictive forecasts.'

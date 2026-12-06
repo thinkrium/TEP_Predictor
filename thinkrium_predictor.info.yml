@@ -1,0 +1,8 @@
+name: Thinkrium Predictor
+type: module
+description: Local linear regression forecasts for Drupal content.
+core_version_requirement: ^11
+package: Thinkrium
+dependencies:
+  - drupal:node
+  - drupal:datetime
